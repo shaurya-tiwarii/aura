@@ -1,4 +1,4 @@
-# Secrets — never commit
+# Secrets - never commit
 .env
 .env.local
 *.env
@@ -35,3 +35,7 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Agent instruction files (keep local)
+AGENTS.md
+CLAUDE.md
